@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form name="hello" onsubmit="validate()">
+        name: <input type="text" name="thename">
+        <button type="submit" value="submit">submit
+        </button>
+    </form>
+
+    <script>
+        function validate(){
+            var x = document.forms["hello"]["thename"].value
+            if (x==""){
+                alert("name must be filled out")
+                return false
+            }
+        }
+    </script>
+</body>
+</html>
